@@ -1,0 +1,14 @@
+streamlit
+python-dotenv
+pandas
+numpy
+chromadb
+pypdf
+pdfplumber
+pytesseract
+pdf2image
+rapidfuzz
+ollama
+openai
+sentence-transformers
+torchvision
